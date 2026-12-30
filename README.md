@@ -74,7 +74,7 @@ price_comparison/
 
 ## Dependencies
 
-- Python 3.8+
+- Python 3.10+
 - Selenium
 - BeautifulSoup4
 - Requests
